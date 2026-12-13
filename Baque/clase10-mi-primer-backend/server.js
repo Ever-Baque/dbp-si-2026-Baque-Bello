@@ -21,6 +21,23 @@ app.get('/api/productos', (req, res) => {
   res.json(productos);
 });
 
+app.post('/api/productos', (req, res) => {
+  const { nombre, precio } = req.body;
+  if (!nombre || typeof precio !== 'number') {
+    return res.status(400).json({
+      error: 'Debe enviar "nombre" (texto) y "precio" (número)'
+    });
+  }
+
+  const nuevoProducto = {
+    id: productos.length + 1,
+    nombre: String(nombre).trim(),
+    precio
+  };
+  productos.push(nuevoProducto);
+  res.status(201).json(nuevoProducto);
+});
+
 app.listen(PORT, () => {
   console.log(`Servidor escuchando en http://localhost:${PORT}`);
 });
