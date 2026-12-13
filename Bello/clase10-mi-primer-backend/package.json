@@ -1,0 +1,12 @@
+{
+  "name": "clase10-mi-primer-backend",
+  "version": "1.0.0",
+  "description": "Práctica de la Clase 10: Servidor backend con Node.js y Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
