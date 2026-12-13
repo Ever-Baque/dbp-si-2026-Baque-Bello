@@ -10,7 +10,7 @@ Repositorio colaborativo de la asignatura **Desarrollo Basado en Plataformas** (
 ## Proyectos
 
 - `Baque/clase10-mi-primer-backend/`: Práctica de la Clase 10 con Node.js y Express. Expone una API REST básica con las rutas `GET /`, `GET /api/productos` y `POST /api/productos` (con validación de entrada).
-- `Bello/clase10-mi-primer-backend/`: Práctica de la Clase 10 del Integrante 2 *(pendiente de integración)*.
+- `Bello/clase10-mi-primer-backend/`: Práctica de la Clase 10 con Node.js y Express. Expone una API REST básica de tareas con las rutas `GET /`, `GET /api/tareas`, `GET /api/tareas/:id` y `POST /api/tareas` (con validación de entrada).
 
 ## Instrucciones de ejecución (Node.js)
 
@@ -19,7 +19,7 @@ Repositorio colaborativo de la asignatura **Desarrollo Basado en Plataformas** (
    git clone https://github.com/Ever-Baque/dbp-si-2026-Baque-Bello.git
    cd dbp-si-2026-Baque-Bello
    ```
-2. Ingresar a la carpeta del proyecto (por ejemplo, `Baque/clase10-mi-primer-backend`):
+2. Ingresar a la carpeta del proyecto (por ejemplo, `Baque/clase10-mi-primer-backend` o `Bello/clase10-mi-primer-backend`):
    ```bash
    cd Baque/clase10-mi-primer-backend
    ```
@@ -31,4 +31,4 @@ Repositorio colaborativo de la asignatura **Desarrollo Basado en Plataformas** (
    ```bash
    node server.js
    ```
-5. Abrir en el navegador o cliente HTTP `http://localhost:3000` (o `http://localhost:3000/api/productos`).
+5. Abrir en el navegador o cliente HTTP `http://localhost:3000` (por ejemplo, `http://localhost:3000/api/productos` o `http://localhost:3000/api/tareas`).
