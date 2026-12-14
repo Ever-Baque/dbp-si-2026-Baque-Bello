@@ -1,6 +1,6 @@
 # Desarrollo Basado en Plataformas
 
-**Paralelo:**
+**Paralelo:** A
 
 ## Integrantes
 - Baque Teran Ever Andres (`@Ever-Baque`)
