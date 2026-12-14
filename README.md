@@ -1,34 +1,19 @@
-# dbp-si-2026-Baque-Bello
+# Desarrollo Basado en Plataformas
 
-Repositorio colaborativo de la asignatura **Desarrollo Basado en Plataformas** (E-virtual).
+**Paralelo:** E-virtual
 
 ## Integrantes
-
-1. **Baque Teran Ever Andres** — GitHub: [@Ever-Baque](https://github.com/Ever-Baque)
-2. **Quijije Bello Jackie Leandro** — GitHub: [@Jquijije3636-byte](https://github.com/Jquijije3636-byte)
+- Baque Teran Ever Andres (`@Ever-Baque`)
+- Quijije Bello Jackie Leandro (`@Jquijije3636-byte`)
 
 ## Proyectos
+- `Baque/clase10-mi-primer-backend`: API básica de productos en Node.js y Express.
+- `Bello/clase10-mi-primer-backend`: API básica de tareas en Node.js y Express.
 
-- `Baque/clase10-mi-primer-backend/`: Práctica de la Clase 10 con Node.js y Express. Expone una API REST básica con las rutas `GET /`, `GET /api/productos` y `POST /api/productos` (con validación de entrada).
-- `Bello/clase10-mi-primer-backend/`: Práctica de la Clase 10 con Node.js y Express. Expone una API REST básica de tareas con las rutas `GET /`, `GET /api/tareas`, `GET /api/tareas/:id` y `POST /api/tareas` (con validación de entrada).
+## Ejecución
+Entrar a la carpeta del proyecto y ejecutar:
 
-## Instrucciones de ejecución (Node.js)
-
-1. Clonar el repositorio:
-   ```bash
-   git clone https://github.com/Ever-Baque/dbp-si-2026-Baque-Bello.git
-   cd dbp-si-2026-Baque-Bello
-   ```
-2. Ingresar a la carpeta del proyecto (por ejemplo, `Baque/clase10-mi-primer-backend` o `Bello/clase10-mi-primer-backend`):
-   ```bash
-   cd Baque/clase10-mi-primer-backend
-   ```
-3. Instalar dependencias:
-   ```bash
-   npm install
-   ```
-4. Ejecutar el servidor:
-   ```bash
-   node server.js
-   ```
-5. Abrir en el navegador o cliente HTTP `http://localhost:3000` (por ejemplo, `http://localhost:3000/api/productos` o `http://localhost:3000/api/tareas`).
+```bash
+npm install
+node server.js
+```
